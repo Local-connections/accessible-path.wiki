@@ -18,10 +18,28 @@ Traditional navigation for pedestrians are generally optimize for distance and t
 <img width="282" height="181" alt="image" src="https://github.com/user-attachments/assets/2093c54f-be2d-4c29-a744-131db52a1948" />
 <img width="352" height="247" alt="image" src="https://github.com/user-attachments/assets/964b1786-0351-4c57-ac7a-c108f56d0ccb" />
 <img width="399" height="250" alt="image" src="https://github.com/user-attachments/assets/e85d8e8c-e7ac-4275-8445-a26609cef3da" />
-
-
+<img width="455" height="240" alt="image" src="https://github.com/user-attachments/assets/1b555623-dc46-4121-a5d0-6c531ed532b4" />
 
 Accessible Path will address this problem helping users find pedestrian routes that consider mobility-related accessibility requirements, and not relying only on distance or travel time. 
+
+# Core Problem
+How pedestrian system for navigation recommend a usable route between two location while considering physical accessibility barriers and mobility requirements of the user?
+### Example
+Route A:
+- 400 meters
+- Contains stairs
+- Shortest route
+Route B:
+- 550 meters
+- use sidewalk
+- has curb ramps
+- avoid stairs
+- reaches an accessible entrance
+
+Accessible Path would reconsider this constraint and recommend Route B. While traditional system may prefer Route A. 
+
+The first version of 
+
 
  
  
