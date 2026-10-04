@@ -38,7 +38,49 @@ Route B:
 
 Accessible Path would reconsider this constraint and recommend Route B. While traditional system may prefer Route A. 
 
-The first version of 
+# Primary Target Users
+The initial target will be people withe mobility-related accessibility needs. 
+The first version will Sandifer users such as:
+- Manual wheelchair users
+- Power wheelchair users
+- People using walkers
+- People using scratches or other mobility aids
+- People who have difficulty using stairs
+- People who need relatively level pedestrian routes. 
+This peopled need mor detailed information about the physical characteristic of a pedestrian route. 
+
+# Secondary Users
+
+The system could eventually help: 
+- older adults withe limited mobility
+- people recoverin from injuries
+- Parents using strollers
+- People transporting carts or equipment 
+- visitor unfamiliar withe accessible entrance and routes
+
+# Accessibility scope
+- Stairs
+- ramps
+- Curb ramps
+- Accessible pedestrian paths
+- Sidewalk/path availability
+- significant slope
+- physical barriers that prevent passage
+
+Properties may be added later if reliable date such 
+- Surface type
+- Path width
+-Elevator availability
+- Automatic doors
+- temporary construction
+- Snow or temporary obstructions
+
+
+
+
+
+
+
 
 
  
