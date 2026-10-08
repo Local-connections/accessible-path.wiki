@@ -75,8 +75,14 @@ Properties may be added later if reliable date such
 - temporary construction
 - Snow or temporary obstructions
 
-
-
+# Definicion of Done
+[] The promay problem being solved
+[] The primary target users
+[] Secondary users that may benefit
+[] The initial accessibility focus
+[] A representative user scenario
+[] Major features that are explicitly outside the initial scope
+[] a concide inital project goal. 
 
 
 
